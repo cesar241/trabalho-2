@@ -1,0 +1,176 @@
+.victor {
+       padding: 56px;
+       text-align: center
+}
+
+.macaco {
+       font-size: 23px;
+}
+
+.monkey {
+       font-size: 30px;
+}
+
+.tabela {
+       font-size: 30px;
+}
+
+.texto {
+       font-size: 40px;
+}
+
+
+header {
+       background-color: rgb(0, 0, 0);
+       padding: 25px;
+       text-align: center;
+       font-family: Arial, sans-serif;
+}
+
+body {
+       background: url('imagemssss/trabaio\ 01.png') no-repeat center center fixed;
+       background-size: cover;
+       background-attachment: fixed;
+
+}
+
+h1 {
+       color: #e9a20a;
+}
+
+ul {
+       display: flex;
+       justify-content: space-between;
+       list-style: none;
+       align-items: center;
+       padding: 16px 0;
+       text-align: center;
+}
+
+li {
+       color: white;
+}
+
+main {
+       background-color: rgba(0, 0, 0, 0.5);
+       padding: 20px;
+       margin: 20px;
+       border-radius: 10px;
+       color: white;
+}
+
+address {
+       color: white;
+       text-align: center;
+       margin-top: 20px;
+}
+
+a {
+       color: #f8b704;
+       text-decoration: none;
+       font-size: 35px;
+}
+
+input {
+       padding: 10px;
+       font-size: 16px;
+       border: none;
+       border-radius: 5px;
+       margin-right: 10px;
+       text-align: center;
+       justify-content: space-between
+}
+
+.div {
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       height: 100vh;
+       border-radius: 10px;
+}
+
+.mma {
+       background-color: #ffffff;
+       color: #050404;
+       text-align: center;
+       padding: 10px 50px;
+       font-size: 1px;
+       position: fixed;
+       bottom: 0;
+       left: 0;
+       width: 100%;
+       box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+       background-color: #ffffff;
+       color: #050404;
+       text-align: center;
+       padding: 10px 50px;
+       font-size: 10px;
+       bottom: 0;
+       left: 0;
+       width: 100%;
+       box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+
+
+
+}
+
+body {
+       display: flex;
+       flex-direction: column;
+       min-height: 100vh;
+       margin: 0;
+}
+
+.azul {
+       color: #00b7ff;
+
+}
+
+.branco {
+       font-size: 20px;
+       color: white;
+}
+
+h2 {
+       font-size: 28px;
+       color: #e9a20a;
+       margin-bottom: 10px;
+}
+
+hr {
+       border: 0;
+       height: 3px;
+       background-color: #e4e4e4;
+       margin: 2px 0;
+}
+
+.pene {
+       font-size: 20px;
+       color: #000000;
+
+}
+
+.fotos {
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       gap: 20px;
+}
+
+.numeros {
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       gap: 20px;
+       font-size: 40px;
+}
+
+.imagemee {
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       gap: 20px;
+}
